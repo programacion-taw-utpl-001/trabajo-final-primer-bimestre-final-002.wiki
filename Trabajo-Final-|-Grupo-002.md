@@ -6,6 +6,7 @@ Manejo y Visualización de Datos con Python
 
 ## Desarrollo: ##
 
+
 ## Conclusiones: ##
 
 ## Recomendaciones: ##
